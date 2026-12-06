@@ -1,6 +1,8 @@
 # Through the Stone
 
-*An interactive tribute to Coraline's Other World.*
+*An interactive garden to Coraline's Other World.*
+
+**[SITE](https://fransborges.github.io/the_garden/garden/)**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
